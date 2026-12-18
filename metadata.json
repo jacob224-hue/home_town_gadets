@@ -1,0 +1,8 @@
+{
+  "name": "Home Town Geates",
+  "description": "Smartphone store, accessories catalog, shopping cart, and phone repair booking application for HOME TOWN GEATES.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

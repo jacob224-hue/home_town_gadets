@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">Home Town Geates</string>
+    <string name="brand_prefix">HOME TOWN </string>
+    <string name="brand_highlight">GEATES</string>
+    <string name="search_placeholder">Search Products...</string>
+
+    <!-- Navigation & Breadcrumb -->
+    <string name="nav_home">Products</string>
+    <string name="nav_phones">Phones</string>
+    <string name="nav_accessories">Accessories</string>
+    <string name="nav_repairs">Repairs</string>
+    <string name="nav_account">Account</string>
+    <string name="nav_cart">Cart</string>
+    <string name="breadcrumb_store">Home Town Geates</string>
+    <string name="breadcrumb_products">Products</string>
+
+    <!-- Storefront Filters & Sorting -->
+    <string name="filters_title">Filters</string>
+    <string name="clear_all">Clear All</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_price">Price</string>
+    <string name="filter_color">Color</string>
+    <string name="filter_rating">Rating</string>
+    <string name="filter_price_under_100k">UGX 0 - 100k</string>
+    <string name="filter_price_100k_500k">UGX 100k - 500k</string>
+    <string name="filter_price_500k_1500k">UGX 500k - 1.5M</string>
+    <string name="filter_price_over_1500k">Over UGX 1.5M</string>
+    <string name="filter_min_hint">Min</string>
+    <string name="filter_max_hint">Max</string>
+    <string name="sort_by_prefix">Sort by:</string>
+    <string name="sort_ratings">Ratings</string>
+    <string name="sort_price_low">Price: Low to High</string>
+    <string name="sort_price_high">Price: High to Low</string>
+    <string name="showing_products_for">Showing %1$d Products for \"%2$s\"</string>
+    <string name="all_products_label">All Products</string>
+
+    <!-- Hero / Store Banner -->
+    <string name="hero_badge">YOUR TRUSTED PHONE STORE</string>
+    <string name="hero_title_line1">Upgrade Your</string>
+    <string name="hero_title_line2">Digital Life.</string>
+    <string name="hero_subtitle">Latest smartphones, accessories &amp; expert phone repairs at HOME TOWN GEATES.</string>
+    <string name="hero_shop_phones">Shop Phones</string>
+    <string name="hero_repair_phone">Repair Your Phone</string>
+    <string name="hero_offer_tag">WELCOME OFFER</string>
+    <string name="hero_offer_title">Great Deals</string>
+    <string name="hero_offer_subtitle">On selected smartphones</string>
+
+    <!-- Categories -->
+    <string name="categories_eyebrow">EXPLORE OUR STORE</string>
+    <string name="categories_title">Shop by Category</string>
+    <string name="categories_subtitle">Find the right devices and accessories for your needs.</string>
+    <string name="explore_arrow">Explore →</string>
+
+    <!-- Featured Products -->
+    <string name="featured_eyebrow">OUR COLLECTION</string>
+    <string name="featured_title">Products</string>
+    <string name="featured_subtitle">Discover quality phones and accessories at great prices.</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="clear_filter">Show All</string>
+    <string name="no_matching_products">No products match your selected filters or search.</string>
+    <string name="reviews_suffix">%1$s Reviews</string>
+    <string name="sold_suffix">%1$s Sold</string>
+
+    <!-- Repair Services -->
+    <string name="repairs_eyebrow">PROFESSIONAL PHONE CARE</string>
+    <string name="repairs_title">Our Phone Repair Services</string>
+    <string name="repairs_subtitle">Having problems with your phone? Our technicians are ready to help.</string>
+    <string name="request_repair_arrow">Request Repair →</string>
+
+    <!-- Cart -->
+    <string name="cart_title">My Shopping Cart</string>
+    <string name="cart_items_count">%d item(s) in your cart</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_subtitle">Explore our store and add your favourite products.</string>
+    <string name="cart_quantity_label">Quantity: %d</string>
+    <string name="cart_remove">Remove</string>
+    <string name="cart_order_summary">Order Summary</string>
+    <string name="cart_total_label">Total: UGX %s</string>
+    <string name="cart_checkout">Proceed to Checkout</string>
+    <string name="cart_checkout_notice_title">Checkout</string>
+    <string name="cart_checkout_notice_body">Online payment integration is not connected yet. Your order total is UGX %1$s for %2$d item(s).</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Repair Booking -->
+    <string name="booking_eyebrow">HOME TOWN GEATES</string>
+    <string name="booking_title">Book a Phone Repair</string>
+    <string name="booking_subtitle">Tell us about your phone problem and our technicians will assist you.</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Enter your full name</string>
+    <string name="label_phone_number">Phone Number</string>
+    <string name="hint_phone_number">e.g. 07XXXXXXXX</string>
+    <string name="label_phone_brand">Phone Brand</string>
+    <string name="hint_phone_brand">Select phone brand</string>
+    <string name="label_phone_model">Phone Model</string>
+    <string name="hint_phone_model">e.g. iPhone 13</string>
+    <string name="label_repair_type">Repair Type</string>
+    <string name="hint_repair_type">Select repair service</string>
+    <string name="label_problem">Describe the Problem</string>
+    <string name="hint_problem">Explain what is wrong with your phone...</string>
+    <string name="submit_repair_request">Submit Repair Request</string>
+    <string name="repair_received_message">Your repair request has been received!</string>
+    <string name="repair_validation_error">Please complete all required repair fields.</string>
+
+    <!-- Auth -->
+    <string name="login_subtitle">Welcome back! Please login to your account.</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password_link">Forgot Password?</string>
+    <string name="btn_login">Login</string>
+    <string name="no_account_prompt">Don\'t have an account?</string>
+    <string name="create_account_link">Create Account</string>
+    <string name="back_to_home">Back to Home</string>
+
+    <string name="register_subtitle">Create your customer account</string>
+    <string name="hint_register_name">Full Name</string>
+    <string name="hint_register_phone">Phone Number</string>
+    <string name="hint_create_password">Create Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="have_account_prompt">Already have an account?</string>
+    <string name="login_link">Login</string>
+
+    <string name="forgot_title">Forgot your password?</string>
+    <string name="forgot_description">Enter your registered email address. We will send you instructions to reset your password.</string>
+    <string name="hint_forgot_email">Enter your email address</string>
+    <string name="btn_send_reset_link">Send Reset Link</string>
+    <string name="remember_password_prompt">Remember your password?</string>
+
+    <string name="reset_subtitle">Create a new password</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="hint_confirm_new_password">Confirm New Password</string>
+    <string name="btn_reset_password">Reset Password</string>
+    <string name="btn_continue_reset">Proceed to Reset Password</string>
+
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_store_logo">Home Town Geates logo</string>
+    <string name="cd_search">Search products</string>
+    <string name="cd_filters">Open product filters</string>
+    <string name="cd_wishlist">Toggle favorite</string>
+    <string name="cd_menu">Toggle navigation menu</string>
+    <string name="cd_account">Customer account</string>
+    <string name="cd_cart">Shopping cart</string>
+</resources>
